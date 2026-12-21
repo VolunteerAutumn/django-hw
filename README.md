@@ -44,3 +44,11 @@ git add .
 git commit -m "update"
 git push
 ```
+
+# Working with BD Postgres
+```
+pip install psycopg2-binary
+
+```
+
+# Working users

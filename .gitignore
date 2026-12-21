@@ -1,2 +1,6 @@
-.env
-.idea
+.env/
+.vscode/
+__pycache__/
+*.pyc
+dump.txt
+media/
